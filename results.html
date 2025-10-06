@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="results-screen">
+    <h2>🎉 Quiz Results</h2>
+    <p id="score-text"></p>
+    <button id="restart-btn">Restart Quiz</button>
+  </div>
+
+  <script>
+    const score = localStorage.getItem("quizScore");
+    const total = localStorage.getItem("quizTotal");
+    document.getElementById("score-text").textContent = `You got ${score} out of ${total} correct!`;
+
+    document.getElementById("restart-btn").addEventListener("click", () => {
+      window.location.href = "index.html";
+    });
+  </script>
+</body>
+</html>
